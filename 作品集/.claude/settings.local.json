@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -m http.server 8080)",
+      "Bash(open *)",
+      "Bash(screencapture -x /tmp/portfolio_preview.png)",
+      "Bash('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' --headless=new --screenshot=/tmp/portfolio_preview.png --window-size=1920,1080 --no-sandbox http://localhost:8080)",
+      "Read(//tmp/**)",
+      "Bash(xargs kill *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:8080/index.html)",
+      "Bash('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' --headless=new --screenshot=/tmp/portfolio_v3.png --window-size=1920,1080 --no-sandbox http://localhost:8080/index.html)",
+      "Bash('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' --headless=new --screenshot=/tmp/portfolio_v4.png --window-size=1920,1080 --no-sandbox http://localhost:8080/index.html)",
+      "Bash('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' --headless=new --screenshot=/tmp/portfolio_v5.png --window-size=1920,1080 --no-sandbox http://localhost:8080/index.html)",
+      "Bash('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' --headless=new --screenshot=/tmp/portfolio_v6.png --window-size=1920,1080 --no-sandbox http://localhost:8080/index.html)",
+      "Bash('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' --headless=new --screenshot=/tmp/portfolio_v8.png --window-size=1920,1080 --no-sandbox http://localhost:8080/index.html)",
+      "Bash('/Applications/Google Chrome.app/Contents/MacOS/Google Chrome' --headless=new --screenshot=/tmp/portfolio_v9.png --window-size=1920,1080 --no-sandbox http://localhost:8080/index.html)",
+      "Bash(chmod +x *)",
+      "Bash(python3 -c \"import fitz; print\\('pymupdf ok'\\)\")",
+      "Bash(python3 -c \"from pdf2image import convert_from_path; print\\('pdf2image ok'\\)\")",
+      "Bash(python3 *)",
+      "Bash(pip3 install *)",
+      "Bash(sort -k6,7)",
+      "Bash(identify /Users/afding/Desktop/作品集/image/详情方案高保真.png /Users/afding/Desktop/作品集/image/详情方案.png)",
+      "Bash(curl *)",
+      "Bash(grep -n \"^</div>$\\\\|^  </div>$\\\\|WECHAT\\\\|modal-crm\\\\|modal-data\\\\|modal-aigc\" /Users/afding/Desktop/作品集/index.html)",
+      "Bash(awk *)",
+      "Bash(sips *)",
+      "Bash(screencapture /tmp/comp_check2.png)",
+      "Skill(code-review)",
+      "Bash(git push *)",
+      "Bash(git pull *)",
+      "Bash(git rebase *)",
+      "Bash(git fetch *)",
+      "Bash(netlify status *)",
+      "Bash(vercel whoami *)"
+    ]
+  }
+}
